@@ -47,6 +47,10 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmacercade.cs" />
+    <Compile Include="frmacercade.Designer.cs">
+      <DependentUpon>frmacercade.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmContenedor.cs" />
     <Compile Include="frmContenedor.Designer.cs">
       <DependentUpon>frmContenedor.cs</DependentUpon>
@@ -63,6 +67,9 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="frmacercade.resx">
+      <DependentUpon>frmacercade.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmContenedor.resx">
       <DependentUpon>frmContenedor.cs</DependentUpon>
     </EmbeddedResource>
