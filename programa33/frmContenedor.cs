@@ -40,7 +40,13 @@ namespace programa33
 		
 		void ToolStripButton3Click(object sender, EventArgs e)
 		{
-			
+			DialogResult respuesta = MessageBox.Show("¿Estás seguro de que deseas cerrar sesion?", "Confirmar y cerrar", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+             if (respuesta == DialogResult.Yes)
+             {
+             	MainForm n=new MainForm();
+             	n.Show();
+             	this.Hide();
+             }
 		}
 		
 		void BtnGestionClick(object sender, EventArgs e)
