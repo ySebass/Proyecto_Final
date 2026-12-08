@@ -77,6 +77,7 @@ namespace programa33
 			this.txtContraseña.Name = "txtContraseña";
 			this.txtContraseña.Size = new System.Drawing.Size(100, 20);
 			this.txtContraseña.TabIndex = 3;
+			this.txtContraseña.UseSystemPasswordChar = true;
 			// 
 			// btnIngresar
 			// 
