@@ -57,7 +57,7 @@ namespace programa33
 						 if(coincidencias > 0)
                           {
                               MessageBox.Show("¡Bienvenido al sistema, "+ txtUsuario.Text+" !", "Acceso Correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                              frmUsuarios menu = new frmUsuarios();
+                              frmContenedor menu = new frmContenedor();
                               menu.Show();
                               this.Hide();
                           }
