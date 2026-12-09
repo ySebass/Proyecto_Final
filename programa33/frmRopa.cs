@@ -191,9 +191,46 @@ namespace programa33
 			}
 		}
 		
+		// 5. SEARCH (Busca prendas por nombre o talla)
 		void BtnBuscarClick(object sender, EventArgs e)
 		{
-			
+		    // Si el cuadro de búsqueda está vacío, vuelve a mostrar todo el inventario
+		    if (string.IsNullOrWhiteSpace(txtBuscar.Text))
+		    {
+		        CargarDatos();
+		        return;
+		    }
+		
+		    using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
+		    {
+		        try
+		        {
+		            conn.Open();
+		            // Busca coincidencias parciales en Prenda o Talla
+		            string query = "SELECT Id, Prenda, Talla, Precio, Stock FROM Productos WHERE Prenda LIKE ? OR Talla LIKE ?";
+		            using (OleDbCommand cmd = new OleDbCommand(query, conn))
+		            {
+		                string filtro = "%" + txtBuscar.Text.Trim() + "%";
+		                cmd.Parameters.AddWithValue("@Prenda", filtro);
+		                cmd.Parameters.AddWithValue("@Talla", filtro);
+		
+		                OleDbDataAdapter da = new OleDbDataAdapter(cmd);
+		                DataTable dt = new DataTable();
+		                da.Fill(dt);
+		                dgvRopa.DataSource = dt;
+		
+		                if (dt.Rows.Count == 0)
+		                {
+		                    MessageBox.Show("No se encontraron prendas con ese criterio.", "Sin resultados", MessageBoxButtons.OK, MessageBoxIcon.Information);
+		                }
+		            }
+		        }
+		        catch (Exception ex)
+		        {
+		            MessageBox.Show("Error al buscar:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+		        }
+		    }
 		}
+
 	}
 }

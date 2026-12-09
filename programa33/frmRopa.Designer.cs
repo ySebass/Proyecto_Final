@@ -50,6 +50,7 @@ namespace programa33
 			this.txtStock = new System.Windows.Forms.TextBox();
 			this.lblStock = new System.Windows.Forms.Label();
 			this.btnBuscar = new System.Windows.Forms.Button();
+			this.txtBuscar = new System.Windows.Forms.TextBox();
 			((System.ComponentModel.ISupportInitialize)(this.dgvRopa)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -173,7 +174,7 @@ namespace programa33
 			// btnBuscar
 			// 
 			this.btnBuscar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnBuscar.Location = new System.Drawing.Point(262, 101);
+			this.btnBuscar.Location = new System.Drawing.Point(242, 70);
 			this.btnBuscar.Name = "btnBuscar";
 			this.btnBuscar.Size = new System.Drawing.Size(51, 24);
 			this.btnBuscar.TabIndex = 13;
@@ -181,11 +182,19 @@ namespace programa33
 			this.btnBuscar.UseVisualStyleBackColor = true;
 			this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
 			// 
+			// txtBuscar
+			// 
+			this.txtBuscar.Location = new System.Drawing.Point(218, 41);
+			this.txtBuscar.Name = "txtBuscar";
+			this.txtBuscar.Size = new System.Drawing.Size(100, 20);
+			this.txtBuscar.TabIndex = 14;
+			// 
 			// frmRopa
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(344, 274);
+			this.Controls.Add(this.txtBuscar);
 			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.txtStock);
 			this.Controls.Add(this.lblStock);
@@ -206,6 +215,7 @@ namespace programa33
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.TextBox txtBuscar;
 		private System.Windows.Forms.Button btnBuscar;
 		private System.Windows.Forms.Label lblStock;
 		private System.Windows.Forms.TextBox txtStock;
