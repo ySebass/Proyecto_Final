@@ -52,10 +52,10 @@ namespace programa33
 		
 		void BtnGestionClick(object sender, EventArgs e)
 		{
-             Form frm = ValidarVentanaAbierta(typeof(programa33.frmUsuarios));
+             Form frm = ValidarVentanaAbierta(typeof(programa33.frmRopa));
              if(frm == null)
              {
-                 programa33.frmUsuarios programa33 = new programa33.frmUsuarios();
+                 programa33.frmRopa programa33 = new programa33.frmRopa();
                  programa33.MdiParent=this;
                  programa33.WindowState=FormWindowState.Maximized;
                  programa33.Show();

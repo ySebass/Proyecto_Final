@@ -49,7 +49,7 @@ namespace programa33
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Lucida Bright", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(27, 29);
+			this.label1.Location = new System.Drawing.Point(22, 140);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(54, 23);
 			this.label1.TabIndex = 0;
@@ -58,7 +58,7 @@ namespace programa33
 			// label2
 			// 
 			this.label2.Font = new System.Drawing.Font("Lucida Bright", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(12, 66);
+			this.label2.Location = new System.Drawing.Point(7, 177);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(81, 23);
 			this.label2.TabIndex = 1;
@@ -66,14 +66,14 @@ namespace programa33
 			// 
 			// txtUsuario
 			// 
-			this.txtUsuario.Location = new System.Drawing.Point(87, 26);
+			this.txtUsuario.Location = new System.Drawing.Point(82, 137);
 			this.txtUsuario.Name = "txtUsuario";
 			this.txtUsuario.Size = new System.Drawing.Size(100, 20);
 			this.txtUsuario.TabIndex = 2;
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(87, 63);
+			this.txtContraseña.Location = new System.Drawing.Point(82, 174);
 			this.txtContraseña.Name = "txtContraseña";
 			this.txtContraseña.Size = new System.Drawing.Size(100, 20);
 			this.txtContraseña.TabIndex = 3;
@@ -82,7 +82,7 @@ namespace programa33
 			// btnIngresar
 			// 
 			this.btnIngresar.Font = new System.Drawing.Font("Lucida Bright", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnIngresar.Location = new System.Drawing.Point(54, 105);
+			this.btnIngresar.Location = new System.Drawing.Point(49, 216);
 			this.btnIngresar.Name = "btnIngresar";
 			this.btnIngresar.Size = new System.Drawing.Size(100, 31);
 			this.btnIngresar.TabIndex = 4;
@@ -93,7 +93,7 @@ namespace programa33
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-			this.pictureBox1.Location = new System.Drawing.Point(219, 29);
+			this.pictureBox1.Location = new System.Drawing.Point(49, 12);
 			this.pictureBox1.Name = "pictureBox1";
 			this.pictureBox1.Size = new System.Drawing.Size(100, 107);
 			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -104,7 +104,7 @@ namespace programa33
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(344, 174);
+			this.ClientSize = new System.Drawing.Size(199, 273);
 			this.Controls.Add(this.pictureBox1);
 			this.Controls.Add(this.btnIngresar);
 			this.Controls.Add(this.txtContraseña);
@@ -112,7 +112,7 @@ namespace programa33
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
 			this.Name = "MainForm";
-			this.Text = "Login";
+			this.Text = "FlowersBit";
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
