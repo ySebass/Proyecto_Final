@@ -40,17 +40,19 @@ namespace programa33
 			this.picLogo = new System.Windows.Forms.PictureBox();
 			this.lblSistema = new System.Windows.Forms.Label();
 			this.lblversion = new System.Windows.Forms.Label();
-			this.txtSistema = new System.Windows.Forms.TextBox();
-			this.txtversion = new System.Windows.Forms.TextBox();
 			this.lblSubmodulo = new System.Windows.Forms.Label();
-			this.txtSubmodulo = new System.Windows.Forms.TextBox();
 			this.lblInstitucion = new System.Windows.Forms.Label();
-			this.txtInstitucion = new System.Windows.Forms.TextBox();
 			this.gbintegrantes = new System.Windows.Forms.GroupBox();
 			this.lblIssacElChad = new System.Windows.Forms.Label();
 			this.lblEdwinElChad = new System.Windows.Forms.Label();
 			this.lblKevinElPintor = new System.Windows.Forms.Label();
 			this.lblIntegrantes = new System.Windows.Forms.Label();
+			this.label1 = new System.Windows.Forms.Label();
+			this.label2 = new System.Windows.Forms.Label();
+			this.label3 = new System.Windows.Forms.Label();
+			this.label4 = new System.Windows.Forms.Label();
+			this.label5 = new System.Windows.Forms.Label();
+			this.btncerrar = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
 			this.gbintegrantes.SuspendLayout();
 			this.SuspendLayout();
@@ -71,7 +73,7 @@ namespace programa33
 			this.lblSistema.Name = "lblSistema";
 			this.lblSistema.Size = new System.Drawing.Size(48, 36);
 			this.lblSistema.TabIndex = 1;
-			this.lblSistema.Text = "sistema";
+			this.lblSistema.Text = "sistema:";
 			// 
 			// lblversion
 			// 
@@ -79,36 +81,15 @@ namespace programa33
 			this.lblversion.Name = "lblversion";
 			this.lblversion.Size = new System.Drawing.Size(47, 29);
 			this.lblversion.TabIndex = 2;
-			this.lblversion.Text = "version";
-			// 
-			// txtSistema
-			// 
-			this.txtSistema.Location = new System.Drawing.Point(65, 138);
-			this.txtSistema.Name = "txtSistema";
-			this.txtSistema.Size = new System.Drawing.Size(151, 20);
-			this.txtSistema.TabIndex = 3;
-			// 
-			// txtversion
-			// 
-			this.txtversion.Location = new System.Drawing.Point(65, 174);
-			this.txtversion.Name = "txtversion";
-			this.txtversion.Size = new System.Drawing.Size(151, 20);
-			this.txtversion.TabIndex = 4;
+			this.lblversion.Text = "version:";
 			// 
 			// lblSubmodulo
 			// 
 			this.lblSubmodulo.Location = new System.Drawing.Point(11, 216);
 			this.lblSubmodulo.Name = "lblSubmodulo";
-			this.lblSubmodulo.Size = new System.Drawing.Size(58, 37);
+			this.lblSubmodulo.Size = new System.Drawing.Size(66, 37);
 			this.lblSubmodulo.TabIndex = 5;
-			this.lblSubmodulo.Text = "submodulo";
-			// 
-			// txtSubmodulo
-			// 
-			this.txtSubmodulo.Location = new System.Drawing.Point(83, 213);
-			this.txtSubmodulo.Name = "txtSubmodulo";
-			this.txtSubmodulo.Size = new System.Drawing.Size(133, 20);
-			this.txtSubmodulo.TabIndex = 6;
+			this.lblSubmodulo.Text = "submodulo:";
 			// 
 			// lblInstitucion
 			// 
@@ -116,14 +97,7 @@ namespace programa33
 			this.lblInstitucion.Name = "lblInstitucion";
 			this.lblInstitucion.Size = new System.Drawing.Size(64, 37);
 			this.lblInstitucion.TabIndex = 7;
-			this.lblInstitucion.Text = "institucion";
-			// 
-			// txtInstitucion
-			// 
-			this.txtInstitucion.Location = new System.Drawing.Point(82, 253);
-			this.txtInstitucion.Name = "txtInstitucion";
-			this.txtInstitucion.Size = new System.Drawing.Size(134, 20);
-			this.txtInstitucion.TabIndex = 8;
+			this.lblInstitucion.Text = "institucion:";
 			// 
 			// gbintegrantes
 			// 
@@ -170,18 +144,70 @@ namespace programa33
 			this.lblIntegrantes.TabIndex = 0;
 			this.lblIntegrantes.Text = "Sebastian Lopez Garcia";
 			// 
+			// label1
+			// 
+			this.label1.Location = new System.Drawing.Point(75, 138);
+			this.label1.Name = "label1";
+			this.label1.Size = new System.Drawing.Size(100, 23);
+			this.label1.TabIndex = 10;
+			this.label1.Text = "Proyecto final";
+			// 
+			// label2
+			// 
+			this.label2.Location = new System.Drawing.Point(75, 174);
+			this.label2.Name = "label2";
+			this.label2.Size = new System.Drawing.Size(100, 23);
+			this.label2.TabIndex = 11;
+			this.label2.Text = "Version 1.0.0";
+			// 
+			// label3
+			// 
+			this.label3.Location = new System.Drawing.Point(75, 216);
+			this.label3.Name = "label3";
+			this.label3.Size = new System.Drawing.Size(142, 23);
+			this.label3.TabIndex = 12;
+			this.label3.Text = "METODOLOGIAS ÁGILES";
+			// 
+			// label4
+			// 
+			this.label4.Location = new System.Drawing.Point(75, 230);
+			this.label4.Name = "label4";
+			this.label4.Size = new System.Drawing.Size(142, 23);
+			this.label4.TabIndex = 13;
+			this.label4.Text = "Emplea Frameworks ";
+			// 
+			// label5
+			// 
+			this.label5.Location = new System.Drawing.Point(75, 253);
+			this.label5.Name = "label5";
+			this.label5.Size = new System.Drawing.Size(100, 23);
+			this.label5.TabIndex = 14;
+			this.label5.Text = "CBTIS217";
+			// 
+			// btncerrar
+			// 
+			this.btncerrar.Location = new System.Drawing.Point(98, 279);
+			this.btncerrar.Name = "btncerrar";
+			this.btncerrar.Size = new System.Drawing.Size(109, 38);
+			this.btncerrar.TabIndex = 15;
+			this.btncerrar.Text = "Cerrar";
+			this.btncerrar.UseVisualStyleBackColor = true;
+			this.btncerrar.Click += new System.EventHandler(this.BtncerrarClick);
+			// 
 			// frmacercade
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(444, 329);
+			this.Controls.Add(this.btncerrar);
+			this.Controls.Add(this.label5);
+			this.Controls.Add(this.label4);
+			this.Controls.Add(this.label3);
+			this.Controls.Add(this.label2);
+			this.Controls.Add(this.label1);
 			this.Controls.Add(this.gbintegrantes);
-			this.Controls.Add(this.txtInstitucion);
 			this.Controls.Add(this.lblInstitucion);
-			this.Controls.Add(this.txtSubmodulo);
 			this.Controls.Add(this.lblSubmodulo);
-			this.Controls.Add(this.txtversion);
-			this.Controls.Add(this.txtSistema);
 			this.Controls.Add(this.lblversion);
 			this.Controls.Add(this.lblSistema);
 			this.Controls.Add(this.picLogo);
@@ -193,19 +219,20 @@ namespace programa33
 			((System.ComponentModel.ISupportInitialize)(this.picLogo)).EndInit();
 			this.gbintegrantes.ResumeLayout(false);
 			this.ResumeLayout(false);
-			this.PerformLayout();
 		}
+		private System.Windows.Forms.Button btncerrar;
+		private System.Windows.Forms.Label label5;
+		private System.Windows.Forms.Label label4;
+		private System.Windows.Forms.Label label3;
+		private System.Windows.Forms.Label label2;
+		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Label lblIntegrantes;
 		private System.Windows.Forms.Label lblKevinElPintor;
 		private System.Windows.Forms.Label lblEdwinElChad;
 		private System.Windows.Forms.Label lblIssacElChad;
 		private System.Windows.Forms.GroupBox gbintegrantes;
-		private System.Windows.Forms.TextBox txtInstitucion;
 		private System.Windows.Forms.Label lblInstitucion;
-		private System.Windows.Forms.TextBox txtSubmodulo;
 		private System.Windows.Forms.Label lblSubmodulo;
-		private System.Windows.Forms.TextBox txtversion;
-		private System.Windows.Forms.TextBox txtSistema;
 		private System.Windows.Forms.Label lblversion;
 		private System.Windows.Forms.Label lblSistema;
 		private System.Windows.Forms.PictureBox picLogo;
