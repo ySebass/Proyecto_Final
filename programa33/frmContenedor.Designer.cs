@@ -74,6 +74,7 @@ namespace programa33
 			this.btnAcercaDe.Name = "btnAcercaDe";
 			this.btnAcercaDe.Size = new System.Drawing.Size(80, 22);
 			this.btnAcercaDe.Text = "Acerca De";
+			this.btnAcercaDe.Click += new System.EventHandler(this.BtnAcercaDeClick);
 			// 
 			// btnCerrarSesion
 			// 

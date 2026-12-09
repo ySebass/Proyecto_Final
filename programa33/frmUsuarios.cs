@@ -19,7 +19,7 @@ namespace programa33
 	/// </summary>
 	public partial class frmUsuarios : Form
 	{
-		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=Sistema maistro.mdb;";
+		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=Sistema.mdb;";
 		public frmUsuarios()
 		{
 			

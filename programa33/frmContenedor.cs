@@ -7,6 +7,7 @@
  * To change this template use Tools | Options | Coding | Edit Standard Headers.
  */
 using System;
+using programa33;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -51,9 +52,36 @@ namespace programa33
 		
 		void BtnGestionClick(object sender, EventArgs e)
 		{
-			frmUsuarios menu = new frmUsuarios();
-            menu.Show();
-            this.Hide();
+             Form frm = ValidarVentanaAbierta(typeof(programa33.frmUsuarios));
+             if(frm == null)
+             {
+                 programa33.frmUsuarios programa33 = new programa33.frmUsuarios();
+                 programa33.MdiParent=this;
+                 programa33.WindowState=FormWindowState.Maximized;
+                 programa33.Show();
+             }
+             else
+             {
+                 frm.Activate();
+             }
+         }
+         private Form ValidarVentanaAbierta(Type tipoFormulario)
+         {
+             foreach (Form hijoAbierto in this.MdiChildren)
+             {
+                 if(hijoAbierto.GetType() == tipoFormulario)
+                 {
+                     return hijoAbierto;
+                 }
+             }
+             return null;
+         }
+        
+		void BtnAcercaDeClick(object sender, EventArgs e)
+		{
+    		frmacercade frmacerca = new frmacercade();
+    		frmacerca.MdiParent = this;
+    		frmacerca.Show();
 		}
 	}
 }

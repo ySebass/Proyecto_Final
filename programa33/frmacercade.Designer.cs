@@ -47,11 +47,10 @@ namespace programa33
 			this.lblInstitucion = new System.Windows.Forms.Label();
 			this.txtInstitucion = new System.Windows.Forms.TextBox();
 			this.gbintegrantes = new System.Windows.Forms.GroupBox();
-			this.lblIntegrantes = new System.Windows.Forms.Label();
-			this.lblKevinElPintor = new System.Windows.Forms.Label();
-			this.lblEdwinElChad = new System.Windows.Forms.Label();
 			this.lblIssacElChad = new System.Windows.Forms.Label();
-			this.btncerrar = new System.Windows.Forms.Button();
+			this.lblEdwinElChad = new System.Windows.Forms.Label();
+			this.lblKevinElPintor = new System.Windows.Forms.Label();
+			this.lblIntegrantes = new System.Windows.Forms.Label();
 			((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
 			this.gbintegrantes.SuspendLayout();
 			this.SuspendLayout();
@@ -139,21 +138,13 @@ namespace programa33
 			this.gbintegrantes.TabStop = false;
 			this.gbintegrantes.Text = "integrantes";
 			// 
-			// lblIntegrantes
+			// lblIssacElChad
 			// 
-			this.lblIntegrantes.Location = new System.Drawing.Point(6, 25);
-			this.lblIntegrantes.Name = "lblIntegrantes";
-			this.lblIntegrantes.Size = new System.Drawing.Size(122, 31);
-			this.lblIntegrantes.TabIndex = 0;
-			this.lblIntegrantes.Text = "Sebastian Lopez Garcia";
-			// 
-			// lblKevinElPintor
-			// 
-			this.lblKevinElPintor.Location = new System.Drawing.Point(6, 56);
-			this.lblKevinElPintor.Name = "lblKevinElPintor";
-			this.lblKevinElPintor.Size = new System.Drawing.Size(122, 31);
-			this.lblKevinElPintor.TabIndex = 1;
-			this.lblKevinElPintor.Text = "Kevin Garcia Vega";
+			this.lblIssacElChad.Location = new System.Drawing.Point(6, 100);
+			this.lblIssacElChad.Name = "lblIssacElChad";
+			this.lblIssacElChad.Size = new System.Drawing.Size(141, 35);
+			this.lblIssacElChad.TabIndex = 3;
+			this.lblIssacElChad.Text = "Issac Calderon Vallejo";
 			// 
 			// lblEdwinElChad
 			// 
@@ -163,29 +154,27 @@ namespace programa33
 			this.lblEdwinElChad.TabIndex = 2;
 			this.lblEdwinElChad.Text = "Edwin Rodrigo Ortega Rocha";
 			// 
-			// lblIssacElChad
+			// lblKevinElPintor
 			// 
-			this.lblIssacElChad.Location = new System.Drawing.Point(6, 100);
-			this.lblIssacElChad.Name = "lblIssacElChad";
-			this.lblIssacElChad.Size = new System.Drawing.Size(141, 35);
-			this.lblIssacElChad.TabIndex = 3;
-			this.lblIssacElChad.Text = "Issac Calderon Vallejo";
+			this.lblKevinElPintor.Location = new System.Drawing.Point(6, 56);
+			this.lblKevinElPintor.Name = "lblKevinElPintor";
+			this.lblKevinElPintor.Size = new System.Drawing.Size(122, 31);
+			this.lblKevinElPintor.TabIndex = 1;
+			this.lblKevinElPintor.Text = "Kevin Garcia Vega";
 			// 
-			// btncerrar
+			// lblIntegrantes
 			// 
-			this.btncerrar.Location = new System.Drawing.Point(262, 41);
-			this.btncerrar.Name = "btncerrar";
-			this.btncerrar.Size = new System.Drawing.Size(131, 69);
-			this.btncerrar.TabIndex = 10;
-			this.btncerrar.Text = "cerrar";
-			this.btncerrar.UseVisualStyleBackColor = true;
+			this.lblIntegrantes.Location = new System.Drawing.Point(6, 36);
+			this.lblIntegrantes.Name = "lblIntegrantes";
+			this.lblIntegrantes.Size = new System.Drawing.Size(122, 21);
+			this.lblIntegrantes.TabIndex = 0;
+			this.lblIntegrantes.Text = "Sebastian Lopez Garcia";
 			// 
 			// frmacercade
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(444, 329);
-			this.Controls.Add(this.btncerrar);
 			this.Controls.Add(this.gbintegrantes);
 			this.Controls.Add(this.txtInstitucion);
 			this.Controls.Add(this.lblInstitucion);
@@ -198,13 +187,14 @@ namespace programa33
 			this.Controls.Add(this.picLogo);
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
 			this.Name = "frmacercade";
-			this.Text = "acerca del sistema";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.Text = "Acerca del sistema";
+			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
 			((System.ComponentModel.ISupportInitialize)(this.picLogo)).EndInit();
 			this.gbintegrantes.ResumeLayout(false);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.Button btncerrar;
 		private System.Windows.Forms.Label lblIntegrantes;
 		private System.Windows.Forms.Label lblKevinElPintor;
 		private System.Windows.Forms.Label lblEdwinElChad;
