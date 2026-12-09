@@ -8,7 +8,7 @@
  */
 namespace programa33
 {
-	partial class frmUsuarios
+	partial class frmRopa
 	{
 		/// <summary>
 		/// Designer variable used to keep track of non-visual components.
@@ -39,69 +39,72 @@ namespace programa33
 			this.label1 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
-			this.txtID = new System.Windows.Forms.TextBox();
-			this.txtUsuario = new System.Windows.Forms.TextBox();
-			this.txtClave = new System.Windows.Forms.TextBox();
+			this.txtTalla = new System.Windows.Forms.TextBox();
+			this.txtPrenda = new System.Windows.Forms.TextBox();
+			this.txtPrecio = new System.Windows.Forms.TextBox();
 			this.btnGuardar = new System.Windows.Forms.Button();
 			this.btnEditar = new System.Windows.Forms.Button();
 			this.btnEliminar = new System.Windows.Forms.Button();
 			this.btnLimpiar = new System.Windows.Forms.Button();
-			this.dgvUsuarios = new System.Windows.Forms.DataGridView();
-			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).BeginInit();
+			this.dgvRopa = new System.Windows.Forms.DataGridView();
+			this.txtStock = new System.Windows.Forms.TextBox();
+			this.label4 = new System.Windows.Forms.Label();
+			this.btnBuscar = new System.Windows.Forms.Button();
+			((System.ComponentModel.ISupportInitialize)(this.dgvRopa)).BeginInit();
 			this.SuspendLayout();
 			// 
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(136, 15);
+			this.label1.Location = new System.Drawing.Point(25, 15);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(21, 23);
+			this.label1.Size = new System.Drawing.Size(50, 23);
 			this.label1.TabIndex = 0;
-			this.label1.Text = "ID";
+			this.label1.Text = "Talla";
 			// 
 			// label2
 			// 
 			this.label2.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(107, 38);
+			this.label2.Location = new System.Drawing.Point(16, 38);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(59, 23);
 			this.label2.TabIndex = 1;
-			this.label2.Text = "USUARIO";
+			this.label2.Text = "Prenda";
 			// 
 			// label3
 			// 
 			this.label3.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.Location = new System.Drawing.Point(84, 61);
+			this.label3.Location = new System.Drawing.Point(16, 58);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(82, 23);
 			this.label3.TabIndex = 2;
-			this.label3.Text = "CONTRASEÑA";
+			this.label3.Text = "Precio";
 			// 
-			// txtID
+			// txtTalla
 			// 
-			this.txtID.Location = new System.Drawing.Point(163, 12);
-			this.txtID.Name = "txtID";
-			this.txtID.Size = new System.Drawing.Size(53, 20);
-			this.txtID.TabIndex = 3;
+			this.txtTalla.Location = new System.Drawing.Point(69, 12);
+			this.txtTalla.Name = "txtTalla";
+			this.txtTalla.Size = new System.Drawing.Size(53, 20);
+			this.txtTalla.TabIndex = 3;
 			// 
-			// txtUsuario
+			// txtPrenda
 			// 
-			this.txtUsuario.Location = new System.Drawing.Point(163, 35);
-			this.txtUsuario.Name = "txtUsuario";
-			this.txtUsuario.Size = new System.Drawing.Size(100, 20);
-			this.txtUsuario.TabIndex = 4;
+			this.txtPrenda.Location = new System.Drawing.Point(69, 35);
+			this.txtPrenda.Name = "txtPrenda";
+			this.txtPrenda.Size = new System.Drawing.Size(100, 20);
+			this.txtPrenda.TabIndex = 4;
 			// 
-			// txtClave
+			// txtPrecio
 			// 
-			this.txtClave.Location = new System.Drawing.Point(163, 58);
-			this.txtClave.Name = "txtClave";
-			this.txtClave.Size = new System.Drawing.Size(100, 20);
-			this.txtClave.TabIndex = 5;
+			this.txtPrecio.Location = new System.Drawing.Point(69, 58);
+			this.txtPrecio.Name = "txtPrecio";
+			this.txtPrecio.Size = new System.Drawing.Size(100, 20);
+			this.txtPrecio.TabIndex = 5;
 			// 
 			// btnGuardar
 			// 
 			this.btnGuardar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnGuardar.Location = new System.Drawing.Point(63, 101);
+			this.btnGuardar.Location = new System.Drawing.Point(37, 101);
 			this.btnGuardar.Name = "btnGuardar";
 			this.btnGuardar.Size = new System.Drawing.Size(50, 23);
 			this.btnGuardar.TabIndex = 6;
@@ -112,7 +115,7 @@ namespace programa33
 			// btnEditar
 			// 
 			this.btnEditar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEditar.Location = new System.Drawing.Point(119, 100);
+			this.btnEditar.Location = new System.Drawing.Point(93, 100);
 			this.btnEditar.Name = "btnEditar";
 			this.btnEditar.Size = new System.Drawing.Size(50, 23);
 			this.btnEditar.TabIndex = 7;
@@ -123,7 +126,7 @@ namespace programa33
 			// btnEliminar
 			// 
 			this.btnEliminar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEliminar.Location = new System.Drawing.Point(175, 100);
+			this.btnEliminar.Location = new System.Drawing.Point(149, 100);
 			this.btnEliminar.Name = "btnEliminar";
 			this.btnEliminar.Size = new System.Drawing.Size(50, 24);
 			this.btnEliminar.TabIndex = 8;
@@ -134,7 +137,7 @@ namespace programa33
 			// btnLimpiar
 			// 
 			this.btnLimpiar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnLimpiar.Location = new System.Drawing.Point(231, 100);
+			this.btnLimpiar.Location = new System.Drawing.Point(205, 100);
 			this.btnLimpiar.Name = "btnLimpiar";
 			this.btnLimpiar.Size = new System.Drawing.Size(51, 24);
 			this.btnLimpiar.TabIndex = 9;
@@ -142,45 +145,78 @@ namespace programa33
 			this.btnLimpiar.UseVisualStyleBackColor = true;
 			this.btnLimpiar.Click += new System.EventHandler(this.BtnLimpiarClick);
 			// 
-			// dgvUsuarios
+			// dgvRopa
 			// 
-			this.dgvUsuarios.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvUsuarios.Location = new System.Drawing.Point(13, 129);
-			this.dgvUsuarios.Name = "dgvUsuarios";
-			this.dgvUsuarios.Size = new System.Drawing.Size(319, 133);
-			this.dgvUsuarios.TabIndex = 10;
-			this.dgvUsuarios.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvUsuariosCellClick);
+			this.dgvRopa.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.dgvRopa.Location = new System.Drawing.Point(13, 129);
+			this.dgvRopa.Name = "dgvRopa";
+			this.dgvRopa.Size = new System.Drawing.Size(319, 133);
+			this.dgvRopa.TabIndex = 10;
+			this.dgvRopa.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvRopaCellClick);
 			// 
-			// frmUsuarios
+			// txtStock
+			// 
+			this.txtStock.Location = new System.Drawing.Point(231, 12);
+			this.txtStock.Name = "txtStock";
+			this.txtStock.Size = new System.Drawing.Size(53, 20);
+			this.txtStock.TabIndex = 12;
+			// 
+			// label4
+			// 
+			this.label4.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label4.Location = new System.Drawing.Point(187, 15);
+			this.label4.Name = "label4";
+			this.label4.Size = new System.Drawing.Size(50, 23);
+			this.label4.TabIndex = 11;
+			this.label4.Text = "Stock";
+			// 
+			// btnBuscar
+			// 
+			this.btnBuscar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnBuscar.Location = new System.Drawing.Point(262, 101);
+			this.btnBuscar.Name = "btnBuscar";
+			this.btnBuscar.Size = new System.Drawing.Size(51, 24);
+			this.btnBuscar.TabIndex = 13;
+			this.btnBuscar.Text = "Buscar";
+			this.btnBuscar.UseVisualStyleBackColor = true;
+			this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
+			// 
+			// frmRopa
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(344, 274);
-			this.Controls.Add(this.dgvUsuarios);
+			this.Controls.Add(this.btnBuscar);
+			this.Controls.Add(this.txtStock);
+			this.Controls.Add(this.label4);
+			this.Controls.Add(this.dgvRopa);
 			this.Controls.Add(this.btnLimpiar);
 			this.Controls.Add(this.btnEliminar);
 			this.Controls.Add(this.btnEditar);
 			this.Controls.Add(this.btnGuardar);
-			this.Controls.Add(this.txtClave);
-			this.Controls.Add(this.txtUsuario);
-			this.Controls.Add(this.txtID);
+			this.Controls.Add(this.txtPrecio);
+			this.Controls.Add(this.txtPrenda);
+			this.Controls.Add(this.txtTalla);
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
-			this.Name = "frmUsuarios";
-			this.Text = "frmUsuarios";
-			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).EndInit();
+			this.Name = "frmRopa";
+			this.Text = "FlowersBit";
+			((System.ComponentModel.ISupportInitialize)(this.dgvRopa)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.DataGridView dgvUsuarios;
+		private System.Windows.Forms.Button btnBuscar;
+		private System.Windows.Forms.Label label4;
+		private System.Windows.Forms.TextBox txtStock;
+		private System.Windows.Forms.DataGridView dgvRopa;
 		private System.Windows.Forms.Button btnLimpiar;
 		private System.Windows.Forms.Button btnEliminar;
 		private System.Windows.Forms.Button btnEditar;
 		private System.Windows.Forms.Button btnGuardar;
-		private System.Windows.Forms.TextBox txtClave;
-		private System.Windows.Forms.TextBox txtUsuario;
-		private System.Windows.Forms.TextBox txtID;
+		private System.Windows.Forms.TextBox txtPrecio;
+		private System.Windows.Forms.TextBox txtPrenda;
+		private System.Windows.Forms.TextBox txtTalla;
 		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Label label1;

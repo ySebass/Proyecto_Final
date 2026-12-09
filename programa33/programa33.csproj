@@ -55,9 +55,9 @@
     <Compile Include="frmContenedor.Designer.cs">
       <DependentUpon>frmContenedor.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmUsuarios.cs" />
-    <Compile Include="frmUsuarios.Designer.cs">
-      <DependentUpon>frmUsuarios.cs</DependentUpon>
+    <Compile Include="frmRopa.cs" />
+    <Compile Include="frmRopa.Designer.cs">
+      <DependentUpon>frmRopa.cs</DependentUpon>
     </Compile>
     <Compile Include="MainForm.cs" />
     <Compile Include="MainForm.Designer.cs">
@@ -73,8 +73,8 @@
     <EmbeddedResource Include="frmContenedor.resx">
       <DependentUpon>frmContenedor.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmUsuarios.resx">
-      <DependentUpon>frmUsuarios.cs</DependentUpon>
+    <EmbeddedResource Include="frmRopa.resx">
+      <DependentUpon>frmRopa.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
