@@ -28,5 +28,11 @@ namespace programa33
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtncerrarClick(object sender, EventArgs e)
+		{
+			this.Close();
+			
+		}
 	}
 }
