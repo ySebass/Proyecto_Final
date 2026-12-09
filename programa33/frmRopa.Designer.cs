@@ -48,7 +48,7 @@ namespace programa33
 			this.btnLimpiar = new System.Windows.Forms.Button();
 			this.dgvRopa = new System.Windows.Forms.DataGridView();
 			this.txtStock = new System.Windows.Forms.TextBox();
-			this.label4 = new System.Windows.Forms.Label();
+			this.lblStock = new System.Windows.Forms.Label();
 			this.btnBuscar = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.dgvRopa)).BeginInit();
 			this.SuspendLayout();
@@ -161,14 +161,14 @@ namespace programa33
 			this.txtStock.Size = new System.Drawing.Size(53, 20);
 			this.txtStock.TabIndex = 12;
 			// 
-			// label4
+			// lblStock
 			// 
-			this.label4.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label4.Location = new System.Drawing.Point(187, 15);
-			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(50, 23);
-			this.label4.TabIndex = 11;
-			this.label4.Text = "Stock";
+			this.lblStock.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblStock.Location = new System.Drawing.Point(187, 15);
+			this.lblStock.Name = "lblStock";
+			this.lblStock.Size = new System.Drawing.Size(50, 23);
+			this.lblStock.TabIndex = 11;
+			this.lblStock.Text = "Stock";
 			// 
 			// btnBuscar
 			// 
@@ -188,7 +188,7 @@ namespace programa33
 			this.ClientSize = new System.Drawing.Size(344, 274);
 			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.txtStock);
-			this.Controls.Add(this.label4);
+			this.Controls.Add(this.lblStock);
 			this.Controls.Add(this.dgvRopa);
 			this.Controls.Add(this.btnLimpiar);
 			this.Controls.Add(this.btnEliminar);
@@ -207,7 +207,7 @@ namespace programa33
 			this.PerformLayout();
 		}
 		private System.Windows.Forms.Button btnBuscar;
-		private System.Windows.Forms.Label label4;
+		private System.Windows.Forms.Label lblStock;
 		private System.Windows.Forms.TextBox txtStock;
 		private System.Windows.Forms.DataGridView dgvRopa;
 		private System.Windows.Forms.Button btnLimpiar;
