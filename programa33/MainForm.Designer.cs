@@ -48,19 +48,21 @@ namespace programa33
 			// 
 			// label1
 			// 
-			this.label1.Font = new System.Drawing.Font("Lucida Bright", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(22, 140);
+			this.label1.Font = new System.Drawing.Font("Lucida Bright", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.ForeColor = System.Drawing.Color.LightCoral;
+			this.label1.Location = new System.Drawing.Point(12, 140);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(54, 23);
+			this.label1.Size = new System.Drawing.Size(64, 23);
 			this.label1.TabIndex = 0;
 			this.label1.Text = "Usuario:";
 			// 
 			// label2
 			// 
-			this.label2.Font = new System.Drawing.Font("Lucida Bright", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(7, 177);
+			this.label2.Font = new System.Drawing.Font("Lucida Bright", 9F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.ForeColor = System.Drawing.Color.LightCoral;
+			this.label2.Location = new System.Drawing.Point(0, 177);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(81, 23);
+			this.label2.Size = new System.Drawing.Size(88, 23);
 			this.label2.TabIndex = 1;
 			this.label2.Text = "Contraseña:";
 			// 
@@ -81,10 +83,11 @@ namespace programa33
 			// 
 			// btnIngresar
 			// 
-			this.btnIngresar.Font = new System.Drawing.Font("Lucida Bright", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnIngresar.Font = new System.Drawing.Font("Lucida Bright", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnIngresar.ForeColor = System.Drawing.Color.LightCoral;
 			this.btnIngresar.Location = new System.Drawing.Point(49, 216);
 			this.btnIngresar.Name = "btnIngresar";
-			this.btnIngresar.Size = new System.Drawing.Size(100, 31);
+			this.btnIngresar.Size = new System.Drawing.Size(118, 31);
 			this.btnIngresar.TabIndex = 4;
 			this.btnIngresar.Text = "Iniciar Sesión";
 			this.btnIngresar.UseVisualStyleBackColor = true;
@@ -104,6 +107,7 @@ namespace programa33
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.SystemColors.ControlDarkDark;
 			this.ClientSize = new System.Drawing.Size(199, 273);
 			this.Controls.Add(this.pictureBox1);
 			this.Controls.Add(this.btnIngresar);

@@ -60,7 +60,7 @@ namespace programa33
 			// picLogo
 			// 
 			this.picLogo.Image = ((System.Drawing.Image)(resources.GetObject("picLogo.Image")));
-			this.picLogo.Location = new System.Drawing.Point(84, 12);
+			this.picLogo.Location = new System.Drawing.Point(170, 12);
 			this.picLogo.Name = "picLogo";
 			this.picLogo.Size = new System.Drawing.Size(105, 109);
 			this.picLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -69,6 +69,7 @@ namespace programa33
 			// 
 			// lblSistema
 			// 
+			this.lblSistema.ForeColor = System.Drawing.Color.LightCoral;
 			this.lblSistema.Location = new System.Drawing.Point(11, 138);
 			this.lblSistema.Name = "lblSistema";
 			this.lblSistema.Size = new System.Drawing.Size(48, 36);
@@ -77,6 +78,7 @@ namespace programa33
 			// 
 			// lblversion
 			// 
+			this.lblversion.ForeColor = System.Drawing.Color.LightCoral;
 			this.lblversion.Location = new System.Drawing.Point(12, 174);
 			this.lblversion.Name = "lblversion";
 			this.lblversion.Size = new System.Drawing.Size(47, 29);
@@ -85,6 +87,7 @@ namespace programa33
 			// 
 			// lblSubmodulo
 			// 
+			this.lblSubmodulo.ForeColor = System.Drawing.Color.LightCoral;
 			this.lblSubmodulo.Location = new System.Drawing.Point(11, 216);
 			this.lblSubmodulo.Name = "lblSubmodulo";
 			this.lblSubmodulo.Size = new System.Drawing.Size(66, 37);
@@ -93,6 +96,7 @@ namespace programa33
 			// 
 			// lblInstitucion
 			// 
+			this.lblInstitucion.ForeColor = System.Drawing.Color.LightCoral;
 			this.lblInstitucion.Location = new System.Drawing.Point(12, 253);
 			this.lblInstitucion.Name = "lblInstitucion";
 			this.lblInstitucion.Size = new System.Drawing.Size(64, 37);
@@ -146,6 +150,7 @@ namespace programa33
 			// 
 			// label1
 			// 
+			this.label1.ForeColor = System.Drawing.Color.Black;
 			this.label1.Location = new System.Drawing.Point(75, 138);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(100, 23);
@@ -186,18 +191,21 @@ namespace programa33
 			// 
 			// btncerrar
 			// 
+			this.btncerrar.BackColor = System.Drawing.Color.LightCoral;
+			this.btncerrar.ForeColor = System.Drawing.Color.Black;
 			this.btncerrar.Location = new System.Drawing.Point(98, 279);
 			this.btncerrar.Name = "btncerrar";
 			this.btncerrar.Size = new System.Drawing.Size(109, 38);
 			this.btncerrar.TabIndex = 15;
 			this.btncerrar.Text = "Cerrar";
-			this.btncerrar.UseVisualStyleBackColor = true;
+			this.btncerrar.UseVisualStyleBackColor = false;
 			this.btncerrar.Click += new System.EventHandler(this.BtncerrarClick);
 			// 
 			// frmacercade
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.SystemColors.ControlDarkDark;
 			this.ClientSize = new System.Drawing.Size(444, 329);
 			this.Controls.Add(this.btncerrar);
 			this.Controls.Add(this.label5);
