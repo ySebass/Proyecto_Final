@@ -56,7 +56,8 @@ namespace programa33
 			// 
 			// label1
 			// 
-			this.label1.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.Font = new System.Drawing.Font("Courier New", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.ForeColor = System.Drawing.Color.LightCoral;
 			this.label1.Location = new System.Drawing.Point(25, 15);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(50, 23);
@@ -65,7 +66,8 @@ namespace programa33
 			// 
 			// label2
 			// 
-			this.label2.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.Font = new System.Drawing.Font("Courier New", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.ForeColor = System.Drawing.Color.LightCoral;
 			this.label2.Location = new System.Drawing.Point(16, 38);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(59, 23);
@@ -74,7 +76,8 @@ namespace programa33
 			// 
 			// label3
 			// 
-			this.label3.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.Font = new System.Drawing.Font("Courier New", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.ForeColor = System.Drawing.Color.LightCoral;
 			this.label3.Location = new System.Drawing.Point(16, 58);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(82, 23);
@@ -104,46 +107,50 @@ namespace programa33
 			// 
 			// btnGuardar
 			// 
+			this.btnGuardar.BackColor = System.Drawing.Color.LightCoral;
 			this.btnGuardar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnGuardar.Location = new System.Drawing.Point(37, 101);
 			this.btnGuardar.Name = "btnGuardar";
 			this.btnGuardar.Size = new System.Drawing.Size(50, 23);
 			this.btnGuardar.TabIndex = 6;
 			this.btnGuardar.Text = "Guardar";
-			this.btnGuardar.UseVisualStyleBackColor = true;
+			this.btnGuardar.UseVisualStyleBackColor = false;
 			this.btnGuardar.Click += new System.EventHandler(this.BtnGuardarClick);
 			// 
 			// btnEditar
 			// 
+			this.btnEditar.BackColor = System.Drawing.Color.LightCoral;
 			this.btnEditar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnEditar.Location = new System.Drawing.Point(93, 100);
 			this.btnEditar.Name = "btnEditar";
 			this.btnEditar.Size = new System.Drawing.Size(50, 23);
 			this.btnEditar.TabIndex = 7;
 			this.btnEditar.Text = "Editar";
-			this.btnEditar.UseVisualStyleBackColor = true;
+			this.btnEditar.UseVisualStyleBackColor = false;
 			this.btnEditar.Click += new System.EventHandler(this.BtnEditarClick);
 			// 
 			// btnEliminar
 			// 
+			this.btnEliminar.BackColor = System.Drawing.Color.LightCoral;
 			this.btnEliminar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnEliminar.Location = new System.Drawing.Point(149, 100);
 			this.btnEliminar.Name = "btnEliminar";
 			this.btnEliminar.Size = new System.Drawing.Size(50, 24);
 			this.btnEliminar.TabIndex = 8;
 			this.btnEliminar.Text = "Eliminar";
-			this.btnEliminar.UseVisualStyleBackColor = true;
+			this.btnEliminar.UseVisualStyleBackColor = false;
 			this.btnEliminar.Click += new System.EventHandler(this.BtnEliminarClick);
 			// 
 			// btnLimpiar
 			// 
+			this.btnLimpiar.BackColor = System.Drawing.Color.LightCoral;
 			this.btnLimpiar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnLimpiar.Location = new System.Drawing.Point(205, 100);
 			this.btnLimpiar.Name = "btnLimpiar";
 			this.btnLimpiar.Size = new System.Drawing.Size(51, 24);
 			this.btnLimpiar.TabIndex = 9;
 			this.btnLimpiar.Text = "Limpiar";
-			this.btnLimpiar.UseVisualStyleBackColor = true;
+			this.btnLimpiar.UseVisualStyleBackColor = false;
 			this.btnLimpiar.Click += new System.EventHandler(this.BtnLimpiarClick);
 			// 
 			// dgvRopa
@@ -164,7 +171,8 @@ namespace programa33
 			// 
 			// lblStock
 			// 
-			this.lblStock.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblStock.Font = new System.Drawing.Font("Courier New", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lblStock.ForeColor = System.Drawing.Color.LightCoral;
 			this.lblStock.Location = new System.Drawing.Point(187, 15);
 			this.lblStock.Name = "lblStock";
 			this.lblStock.Size = new System.Drawing.Size(50, 23);
@@ -193,6 +201,7 @@ namespace programa33
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.SystemColors.ControlDarkDark;
 			this.ClientSize = new System.Drawing.Size(344, 274);
 			this.Controls.Add(this.txtBuscar);
 			this.Controls.Add(this.btnBuscar);
