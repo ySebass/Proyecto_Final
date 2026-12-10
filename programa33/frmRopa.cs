@@ -18,7 +18,7 @@ namespace programa33
 	public partial class frmRopa : Form
 	{
 		private string cadenaConexion = @"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=Sistema.mdb;";
-
+		private int idSeleccionado = 0;
 		public frmRopa()
 		{
 			InitializeComponent();
@@ -109,6 +109,7 @@ namespace programa33
 						cmd.Parameters.AddWithValue("@Precio", Convert.ToDecimal(txtPrecio.Text.Trim()));
 						cmd.Parameters.AddWithValue("@Stock", Convert.ToInt32(txtStock.Text.Trim()));
 						cmd.Parameters.AddWithValue("@Id", Convert.ToInt32(txtTalla.Text));
+						cmd.Parameters.AddWithValue("@Id", idSeleccionado);
 
 						cmd.ExecuteNonQuery();
 						MessageBox.Show("Prenda actualizada", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -129,6 +130,7 @@ namespace programa33
 
 		private void LimpiarCampos()
 		{
+			idSeleccionado = 0;
 			txtTalla.Clear();
 			txtPrenda.Clear();
 			txtTalla.Clear();
@@ -163,7 +165,7 @@ namespace programa33
 					string query = "DELETE FROM Productos WHERE Id = ?";
 					using (OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
-						cmd.Parameters.AddWithValue("@Id", Convert.ToInt32(txtTalla.Text));
+						cmd.Parameters.AddWithValue("@Id", idSeleccionado);
 						cmd.ExecuteNonQuery();
 						MessageBox.Show("Prenda eliminada", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
 						LimpiarCampos();
@@ -183,6 +185,7 @@ namespace programa33
 			if (e.RowIndex >= 0)
 			{
 				DataGridViewRow fila = dgvRopa.Rows[e.RowIndex];
+				idSeleccionado = Convert.ToInt32(fila.Cells["Id"].Value);
 				txtTalla.Text = fila.Cells["Id"].Value.ToString();
 				txtPrenda.Text = fila.Cells["Prenda"].Value.ToString();
 				txtTalla.Text = fila.Cells["Talla"].Value.ToString();
