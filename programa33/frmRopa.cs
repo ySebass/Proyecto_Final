@@ -108,7 +108,7 @@ namespace programa33
 						cmd.Parameters.AddWithValue("@Talla", txtTalla.Text.Trim());
 						cmd.Parameters.AddWithValue("@Precio", Convert.ToDecimal(txtPrecio.Text.Trim()));
 						cmd.Parameters.AddWithValue("@Stock", Convert.ToInt32(txtStock.Text.Trim()));
-						cmd.Parameters.AddWithValue("@Id", Convert.ToInt32(txtTalla.Text));
+						cmd.Parameters.AddWithValue("@Id", Convert.ToInt32(idSeleccionado));
 						cmd.Parameters.AddWithValue("@Id", idSeleccionado);
 
 						cmd.ExecuteNonQuery();
